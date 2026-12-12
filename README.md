@@ -20,17 +20,6 @@ Cave World adds a cave focused world preset for Minecraft Java Edition 1.21.1 on
 
 - Minecraft Java Edition 1.21.1
 - NeoForge 21.1.172 or later for Minecraft 1.21.1
-- Java 21 to build from source
-
-### Build
-
-On Windows, run:
-
-```powershell
-.\gradlew.bat build
-```
-
-The mod jar is created in `build/libs/`.
 
 ## 日本語
 
@@ -52,14 +41,3 @@ Cave Worldは、Minecraft Java Edition 1.21.1／NeoForge向けの洞窟ワール
 
 - Minecraft Java Edition 1.21.1
 - Minecraft 1.21.1対応 NeoForge 21.1.172以降
-- ソースからビルドする場合はJava 21
-
-### ビルド方法
-
-Windowsでは次を実行します。
-
-```powershell
-.\gradlew.bat build
-```
-
-MODのjarは `build/libs/` に作成されます。
